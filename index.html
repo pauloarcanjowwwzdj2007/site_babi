@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Nós ❤️</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    }
+
+    .gallery {
+      margin-top: 20px;
+    }
+
+    img {
+      width: 200px;
+      border-radius: 15px;
+      margin: 10px;
+    }
+
+    .message {
+      display: none;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #ff6b81;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    @keyframes cair {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>💖 Nossa História 💖</h1>
+
+  <div class="gallery">
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+    <img src="foto4.jpg">
+    <img src="foto5.jpg">
+    <img src="foto6.jpg">
+    <img src="foto7.jpg">
+    <img src="foto8.jpg">
+    <img src="foto9.jpg">
+    <img src="foto10.jpg">
+    <img src="foto11.jpg">
+    <img src="foto12.jpg">
+    <img src="foto13.jpg">
+    <img src="foto14.jpg">
+  </div>
+
+  <button onclick="mostrarMensagem()">Clique aqui ❤️</button>
+
+  <div class="message" id="msg">
+    Amor,<br><br>
+    Eu fiz isso aqui só pra você 💖<br>
+    Porque você é a melhor coisa que já me aconteceu.<br><br>
+    EU te amo demais ❤️ obrigado por tudo, isso para ficar salvo para você não sei se vou ter oportunidade de te dar outro presente mais fica para ti. Eu fiz hoje nesse momento já chorei muito desde pegar essas fotos ate aqui que sou eu mesmo escrevendo mas enfim obrigado por tudo, desculpa nossas brigas, saiba que fui muito feliz, sempre vou te amar muito acho que dependendo oq acontecer vou me recuperar nunca mas enfim fica essa mensagem. Cuide se sempre, treine, se alimenta, não ache nunca que as pessoas te odeiam, você é uma princesa especial e sempre vai conseguir amigos, realmente to muito triste mas aproveita essas fotinhas são minhas preferidas.
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("msg").style.display = "block";
+    }
+
+    function criarCoracao() {
+      const coracao = document.createElement("div");
+      coracao.innerHTML = "💖";
+      coracao.style.position = "fixed";
+      coracao.style.top = "-10px";
+      coracao.style.left = Math.random() * window.innerWidth + "px";
+      coracao.style.fontSize = (Math.random() * 20 + 20) + "px";
+      coracao.style.animation = "cair 5s linear";
+      document.body.appendChild(coracao);
+
+      setTimeout(() => {
+        coracao.remove();
+      }, 5000);
+    }
+
+    setInterval(criarCoracao, 300);
+  </script>
+
+</body>
+</html>
